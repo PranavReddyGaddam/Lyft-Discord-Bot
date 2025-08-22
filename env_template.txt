@@ -1,0 +1,7 @@
+# Discord Bot Token (required)
+# Get this from https://discord.com/developers/applications
+DISCORD_TOKEN=your_bot_token_here
+
+# Email for Nominatim geocoding service (optional but recommended)
+# Used to identify your bot to OpenStreetMap's geocoding service
+NOMINATIM_EMAIL=your_email@example.com
